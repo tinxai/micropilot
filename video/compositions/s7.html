@@ -1,0 +1,35 @@
+<template>
+<style>
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#e6edf3;overflow:hidden}
+.head{position:absolute;left:100px;top:104px;font-size:54px;font-weight:700;letter-spacing:-0.02em;line-height:1.05;white-space:nowrap}
+.sub{position:absolute;left:100px;top:170px;font-size:28px;color:#8b98a8;white-space:nowrap}
+.vp{position:absolute;left:100px;top:232px;width:1720px;height:730px;overflow:hidden;border-radius:16px;border:1px solid #2a3544;background:#070a0e;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(34,211,238,.08)}
+.zoom{position:absolute;left:0;top:0;transform-origin:0 0}
+.zoom img{display:block}
+.ring{position:absolute;border:3px solid #22d3ee;border-radius:8px;box-shadow:0 0 18px rgba(34,211,238,.7);opacity:0}
+.chipw{position:absolute;left:40px;bottom:34px}
+.chip{display:inline-block;max-width:1380px;padding:16px 26px;font-size:32px;font-weight:600;line-height:1.25;background:rgba(7,10,14,.92);border:1px solid #22d3ee66;border-left:6px solid #22d3ee;border-radius:12px;color:#fff;opacity:0}
+.bar{position:absolute;left:100px;top:104px;width:6px;height:50px;background:#22d3ee;border-radius:3px;display:none}
+</style>
+<div id="root" data-composition-id="s7" data-width="1920" data-height="1080">
+<div class="head clip" id="s7-h" data-start="0.1" data-duration="13.70">Verify with a before / after slider</div>
+<div class="sub clip" id="s7-sb" data-start="0.1" data-duration="13.70">Same field, same sample, new settings.</div>
+<div class="vp clip" id="s7-vp" data-start="0" data-duration="14">
+ <div class="zoom" id="s7-z" style="width:1624px;height:730px"><img src="assets/shots/n4.jpg" style="width:1624px;height:730px"></div>
+ <div class="chipw clip" id="s7-cw0" data-start="1.3" data-duration="3.90"><div class="chip" id="s7-c0">Drag the slider: IMG-001 (baseline) vs IMG-002 (safer settings)</div></div><div class="chipw clip" id="s7-cw1" data-start="5.4" data-duration="2.40"><div class="chip" id="s7-c1">Contrast SNR 6.1 → 37.8, saturation stays at 0%</div></div><div class="chipw clip" id="s7-cw2" data-start="8.2" data-duration="5.40"><div class="chip" id="s7-c2">The unsafe 90% change never executed; the audit log proves it</div></div>
+</div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#s7-h",{opacity:0,y:18},{opacity:1,y:0,duration:.6,ease:"power3.out"},.1);tl.fromTo("#s7-sb",{opacity:0},{opacity:1,duration:.6},.3);
+tl.set("#s7-z",{x:48.0,y:0,scale:1,transformOrigin:"0 0"},0);
+tl.set("#s7-z",{x:48.0,y:0.0,scale:1.000},0);
+tl.to("#s7-z",{x:-224.0,y:-124.8,scale:1.416,duration:1.4,ease:"power2.inOut"},1.0);
+tl.to("#s7-z",{x:-1102.4,y:-302.5,scale:1.738,duration:1.4,ease:"power2.inOut"},8.0);
+tl.fromTo("#s7-c0",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},1.3);tl.to("#s7-c0",{opacity:0,duration:.3},4.90);
+tl.fromTo("#s7-c1",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},5.4);tl.to("#s7-c1",{opacity:0,duration:.3},7.50);
+tl.fromTo("#s7-c2",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},8.2);tl.to("#s7-c2",{opacity:0,duration:.3},13.30);
+
+window.__timelines["s7"]=tl;
+</script>
+</template>

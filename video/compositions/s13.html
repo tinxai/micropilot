@@ -1,0 +1,26 @@
+<template>
+<style>
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#e6edf3;overflow:hidden}
+.head{position:absolute;left:100px;top:104px;font-size:54px;font-weight:700;letter-spacing:-0.02em;line-height:1.05;white-space:nowrap}
+.sub{position:absolute;left:100px;top:170px;font-size:28px;color:#8b98a8;white-space:nowrap}
+.vp{position:absolute;left:100px;top:232px;width:1720px;height:730px;overflow:hidden;border-radius:16px;border:1px solid #2a3544;background:#070a0e;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(34,211,238,.08)}
+.zoom{position:absolute;left:0;top:0;transform-origin:0 0}
+.zoom img{display:block}
+.ring{position:absolute;border:3px solid #22d3ee;border-radius:8px;box-shadow:0 0 18px rgba(34,211,238,.7);opacity:0}
+.chipw{position:absolute;left:40px;bottom:34px}
+.chip{display:inline-block;max-width:1380px;padding:16px 26px;font-size:32px;font-weight:600;line-height:1.25;background:rgba(7,10,14,.92);border:1px solid #22d3ee66;border-left:6px solid #22d3ee;border-radius:12px;color:#fff;opacity:0}
+.bar{position:absolute;left:100px;top:104px;width:6px;height:50px;background:#22d3ee;border-radius:3px;display:none}
+</style>
+<div id="root" data-composition-id="s13" data-width="1920" data-height="1080">
+<div class="head" id="s13-h" style="top:150px;font-size:80px">Try it in two minutes</div>
+<div id="s13-c" style="position:absolute;left:100px;top:300px;padding:28px 40px;font-family:'JetBrains Mono',monospace;font-size:44px;background:#0f141b;border:1px solid #2a3544;border-radius:14px;opacity:0"><span style="color:#8b98a8">$</span> ./start.sh <span style="color:#8b98a8"># → http://localhost:8000</span></div>
+<div id="s13-l" style="position:absolute;left:100px;top:470px;font-size:34px;line-height:1.7;opacity:0">① Click scenario <b style="color:#22d3ee">C</b> — watch the unsafe action get blocked<br>② Approve the safer alternative, then open the <b style="color:#22d3ee">Claims</b> tab<br>③ Type “Do not increase illumination.” mid-run<br>④ Docs: <span style="font-family:'JetBrains Mono',monospace;font-size:28px">README.md · docs/DEMO.md · docs/ARCHITECTURE.md</span></div>
+<div id="s13-f" style="position:absolute;left:100px;top:880px;font-size:28px;color:#8b98a8;opacity:0">Simulated instrument and sample · deterministic demo mode (no API key) · 39 automated tests</div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#s13-h",{opacity:0,y:20},{opacity:1,y:0,duration:.7},.2);tl.fromTo("#s13-c",{opacity:0,y:20},{opacity:1,y:0,duration:.7},1);
+tl.fromTo("#s13-l",{opacity:0},{opacity:1,duration:.8},2.2);tl.fromTo("#s13-f",{opacity:0},{opacity:1,duration:.8},3.6);
+window.__timelines["s13"]=tl;
+</script>
+</template>

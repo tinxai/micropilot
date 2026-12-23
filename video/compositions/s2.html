@@ -1,0 +1,41 @@
+<template>
+<style>
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#e6edf3;overflow:hidden}
+.head{position:absolute;left:100px;top:104px;font-size:54px;font-weight:700;letter-spacing:-0.02em;line-height:1.05;white-space:nowrap}
+.sub{position:absolute;left:100px;top:170px;font-size:28px;color:#8b98a8;white-space:nowrap}
+.vp{position:absolute;left:100px;top:232px;width:1720px;height:730px;overflow:hidden;border-radius:16px;border:1px solid #2a3544;background:#070a0e;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(34,211,238,.08)}
+.zoom{position:absolute;left:0;top:0;transform-origin:0 0}
+.zoom img{display:block}
+.ring{position:absolute;border:3px solid #22d3ee;border-radius:8px;box-shadow:0 0 18px rgba(34,211,238,.7);opacity:0}
+.chipw{position:absolute;left:40px;bottom:34px}
+.chip{display:inline-block;max-width:1380px;padding:16px 26px;font-size:32px;font-weight:600;line-height:1.25;background:rgba(7,10,14,.92);border:1px solid #22d3ee66;border-left:6px solid #22d3ee;border-radius:12px;color:#fff;opacity:0}
+.bar{position:absolute;left:100px;top:104px;width:6px;height:50px;background:#22d3ee;border-radius:3px;display:none}
+</style>
+<div id="root" data-composition-id="s2" data-width="1920" data-height="1080">
+<div class="head clip" id="s2-h" data-start="0.1" data-duration="15.70">One screen, four zones</div>
+<div class="sub clip" id="s2-sb" data-start="0.1" data-duration="15.70">Everything the agents do is visible here, live.</div>
+<div class="vp clip" id="s2-vp" data-start="0" data-duration="16">
+ <div class="zoom" id="s2-z" style="width:1624px;height:730px"><img src="assets/shots/n1.jpg" style="width:1624px;height:730px"></div>
+ <div class="chipw clip" id="s2-cw0" data-start="0.4" data-duration="1.10"><div class="chip" id="s2-c0">Plan · chat · demos · approvals · controls</div></div><div class="chipw clip" id="s2-cw1" data-start="1.8" data-duration="2.70"><div class="chip" id="s2-c1">1  LEFT: experiment plan and chat with the agents</div></div><div class="chipw clip" id="s2-cw2" data-start="4.8" data-duration="2.70"><div class="chip" id="s2-c2">2  CENTER: viewer, evidence overlays, sample map</div></div><div class="chipw clip" id="s2-cw3" data-start="7.8" data-duration="2.70"><div class="chip" id="s2-c3">3  RIGHT: agent status, decisions, timeline, claims</div></div><div class="chipw clip" id="s2-cw4" data-start="10.8" data-duration="2.70"><div class="chip" id="s2-c4">4  BOTTOM: instrument, plots, history, audit, report</div></div><div class="chipw clip" id="s2-cw5" data-start="13.8" data-duration="1.80"><div class="chip" id="s2-c5">Pause and Stop are always one click away</div></div>
+</div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#s2-h",{opacity:0,y:18},{opacity:1,y:0,duration:.6,ease:"power3.out"},.1);tl.fromTo("#s2-sb",{opacity:0},{opacity:1,duration:.6},.3);
+tl.set("#s2-z",{x:48.0,y:0,scale:1,transformOrigin:"0 0"},0);
+tl.set("#s2-z",{x:48.0,y:0.0,scale:1.000},0);
+tl.to("#s2-z",{x:0.0,y:-22.2,scale:1.192,duration:1.4,ease:"power2.inOut"},1.6);
+tl.to("#s2-z",{x:-40.0,y:-21.4,scale:1.176,duration:1.4,ease:"power2.inOut"},4.6);
+tl.to("#s2-z",{x:-172.3,y:-14.8,scale:1.165,duration:1.4,ease:"power2.inOut"},7.6);
+tl.to("#s2-z",{x:48.0,y:-312.8,scale:1.000,duration:1.4,ease:"power2.inOut"},10.6);
+tl.to("#s2-z",{x:48.0,y:0.0,scale:1.000,duration:1.4,ease:"power2.inOut"},13.6);
+tl.fromTo("#s2-c0",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},0.4);tl.to("#s2-c0",{opacity:0,duration:.3},1.20);
+tl.fromTo("#s2-c1",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},1.8);tl.to("#s2-c1",{opacity:0,duration:.3},4.20);
+tl.fromTo("#s2-c2",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},4.8);tl.to("#s2-c2",{opacity:0,duration:.3},7.20);
+tl.fromTo("#s2-c3",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},7.8);tl.to("#s2-c3",{opacity:0,duration:.3},10.20);
+tl.fromTo("#s2-c4",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},10.8);tl.to("#s2-c4",{opacity:0,duration:.3},13.20);
+tl.fromTo("#s2-c5",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},13.8);tl.to("#s2-c5",{opacity:0,duration:.3},15.30);
+
+window.__timelines["s2"]=tl;
+</script>
+</template>

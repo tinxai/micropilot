@@ -1,0 +1,32 @@
+<template>
+<style>
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#e6edf3;overflow:hidden}
+.head{position:absolute;left:100px;top:104px;font-size:54px;font-weight:700;letter-spacing:-0.02em;line-height:1.05;white-space:nowrap}
+.sub{position:absolute;left:100px;top:170px;font-size:28px;color:#8b98a8;white-space:nowrap}
+.vp{position:absolute;left:100px;top:232px;width:1720px;height:730px;overflow:hidden;border-radius:16px;border:1px solid #2a3544;background:#070a0e;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(34,211,238,.08)}
+.zoom{position:absolute;left:0;top:0;transform-origin:0 0}
+.zoom img{display:block}
+.ring{position:absolute;border:3px solid #22d3ee;border-radius:8px;box-shadow:0 0 18px rgba(34,211,238,.7);opacity:0}
+.chipw{position:absolute;left:40px;bottom:34px}
+.chip{display:inline-block;max-width:1380px;padding:16px 26px;font-size:32px;font-weight:600;line-height:1.25;background:rgba(7,10,14,.92);border:1px solid #22d3ee66;border-left:6px solid #22d3ee;border-radius:12px;color:#fff;opacity:0}
+.bar{position:absolute;left:100px;top:104px;width:6px;height:50px;background:#22d3ee;border-radius:3px;display:none}
+</style>
+<div id="root" data-composition-id="s1" data-width="1920" data-height="1080">
+<div id="s1-bg" style="position:absolute;inset:0;background:radial-gradient(1200px 700px at 70% 40%,rgba(34,211,238,.16),transparent 60%)"></div>
+<div id="s1-ring" style="position:absolute;left:1180px;top:240px;width:520px;height:520px;border-radius:50%;border:2px solid rgba(34,211,238,.5)"></div>
+<div id="s1-dot" style="position:absolute;left:1380px;top:440px;width:120px;height:120px;border-radius:50%;background:#22d3ee"></div>
+<div id="s1-t" style="position:absolute;left:120px;top:330px;font-size:150px;font-weight:900;letter-spacing:-0.04em">Micro<span style="color:#22d3ee">Pilot</span></div>
+<div id="s1-s" style="position:absolute;left:124px;top:520px;font-size:44px;font-weight:600;line-height:1.25;width:1000px">AI agents run the microscope.<br>You stay in control.</div>
+<div id="s1-g" style="position:absolute;left:124px;top:700px;font-size:28px;color:#8b98a8">A 2½-minute walkthrough · simulated instrument · demo mode</div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#s1-t",{opacity:.4,y:30},{opacity:1,y:0,duration:.9,ease:"power3.out"},0);
+tl.fromTo("#s1-s",{opacity:0,y:24},{opacity:1,y:0,duration:.8,ease:"power3.out"},1.2);
+tl.fromTo("#s1-g",{opacity:0},{opacity:1,duration:.8},2.4);
+tl.fromTo("#s1-ring",{scale:.6,opacity:.4},{scale:1,opacity:1,duration:1.2,ease:"power2.out"},0);
+tl.fromTo("#s1-dot",{scale:0},{scale:1,duration:.8,ease:"back.out(2)"},.9);
+tl.to("#s1-ring",{scale:1.08,duration:3,ease:"sine.inOut",yoyo:true,repeat:1},2);
+window.__timelines["s1"]=tl;
+</script>
+</template>

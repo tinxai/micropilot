@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a0d12;
+  --color-foreground: #e6edf3;
+  --color-panel: #0f141b;
+  --color-panel-2: #141b24;
+  --color-border: #222c38;
+  --color-muted: #8b98a8;
+  --color-primary: #22d3ee;
+  --color-ok: #34d399;
+  --color-warn: #fbbf24;
+  --color-bad: #f87171;
+  --color-info: #60a5fa;
+  --color-violet: #a78bfa;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html, body, #root { height: 100%; margin: 0; }
+body { font-family: var(--font-sans); font-size: 15px; overflow: hidden; -webkit-font-smoothing: antialiased; }
+* { scrollbar-width: thin; scrollbar-color: #2b3746 transparent; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+@keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(34,211,238,.55); } 100% { box-shadow: 0 0 0 8px rgba(34,211,238,0); } }
+.pulse { animation: pulse-ring 1.4s ease-out infinite; }
+@keyframes flash { 0% { background: rgba(251,191,36,.28); } 100% { background: transparent; } }
+.flash { animation: flash 2.4s ease-out 1; }
+@keyframes march { to { stroke-dashoffset: -24; } }
+.march { animation: march 1s linear infinite; }

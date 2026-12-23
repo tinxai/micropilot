@@ -1,0 +1,30 @@
+<template>
+<style>
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#e6edf3;overflow:hidden}
+.head{position:absolute;left:100px;top:104px;font-size:54px;font-weight:700;letter-spacing:-0.02em;line-height:1.05;white-space:nowrap}
+.sub{position:absolute;left:100px;top:170px;font-size:28px;color:#8b98a8;white-space:nowrap}
+.vp{position:absolute;left:100px;top:232px;width:1720px;height:730px;overflow:hidden;border-radius:16px;border:1px solid #2a3544;background:#070a0e;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(34,211,238,.08)}
+.zoom{position:absolute;left:0;top:0;transform-origin:0 0}
+.zoom img{display:block}
+.ring{position:absolute;border:3px solid #22d3ee;border-radius:8px;box-shadow:0 0 18px rgba(34,211,238,.7);opacity:0}
+.chipw{position:absolute;left:40px;bottom:34px}
+.chip{display:inline-block;max-width:1380px;padding:16px 26px;font-size:32px;font-weight:600;line-height:1.25;background:rgba(7,10,14,.92);border:1px solid #22d3ee66;border-left:6px solid #22d3ee;border-radius:12px;color:#fff;opacity:0}
+.bar{position:absolute;left:100px;top:104px;width:6px;height:50px;background:#22d3ee;border-radius:3px;display:none}
+</style>
+<div id="root" data-composition-id="s10" data-width="1920" data-height="1080">
+<div class="head" id="s10-h">Redirect it in plain language, any time</div>
+<div class="sub" id="s10-sb">The planner re-evaluates the remaining plan; the gateway enforces constraints independently.</div>
+<div style="position:absolute;left:100px;top:290px;width:1000px;height:520px"><div id="s10-l0" style="position:absolute;left:0;top:0px;padding:18px 30px;font-size:34px;font-weight:600;background:rgba(34,211,238,.13);border:1px solid #22d3ee55;border-radius:30px 30px 30px 6px;opacity:0">Do not increase illumination.</div><div id="s10-l1" style="position:absolute;left:0;top:92px;padding:18px 30px;font-size:34px;font-weight:600;background:rgba(34,211,238,.13);border:1px solid #22d3ee55;border-radius:30px 30px 30px 6px;opacity:0">Use a lower exposure.</div><div id="s10-l2" style="position:absolute;left:0;top:184px;padding:18px 30px;font-size:34px;font-weight:600;background:rgba(34,211,238,.13);border:1px solid #22d3ee55;border-radius:30px 30px 30px 6px;opacity:0">Investigate the region on the left instead.</div><div id="s10-l3" style="position:absolute;left:0;top:276px;padding:18px 30px;font-size:34px;font-weight:600;background:rgba(34,211,238,.13);border:1px solid #22d3ee55;border-radius:30px 30px 30px 6px;opacity:0">Skip segmentation and acquire another image.</div><div id="s10-l4" style="position:absolute;left:0;top:368px;padding:18px 30px;font-size:34px;font-weight:600;background:rgba(34,211,238,.13);border:1px solid #22d3ee55;border-radius:30px 30px 30px 6px;opacity:0">Stop the experiment and explain the findings so far.</div></div>
+<div id="s10-ctl" style="position:absolute;left:1190px;top:290px;width:630px;opacity:0">
+<div style="font-size:28px;letter-spacing:.14em;color:#8b98a8;font-weight:700;margin-bottom:18px">ALWAYS AVAILABLE</div>
+<div style="font-size:34px;font-weight:600;line-height:1.6">Pause · Resume · Stop<br>Approve · Reject · Modify<br>Request safer alternative<br>Manual microscope control<br>ROI selection</div>
+<div style="margin-top:22px;font-size:28px;color:#8b98a8">Manual commands still pass the safety gateway.</div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#s10-h",{opacity:0,y:20},{opacity:1,y:0,duration:.6},.2);tl.fromTo("#s10-sb",{opacity:0},{opacity:1,duration:.6},.5);
+tl.fromTo("#s10-l0",{opacity:0,x:-30},{opacity:1,x:0,duration:.5,ease:"power2.out"},1.0);tl.fromTo("#s10-l1",{opacity:0,x:-30},{opacity:1,x:0,duration:.5,ease:"power2.out"},2.7);tl.fromTo("#s10-l2",{opacity:0,x:-30},{opacity:1,x:0,duration:.5,ease:"power2.out"},4.4);tl.fromTo("#s10-l3",{opacity:0,x:-30},{opacity:1,x:0,duration:.5,ease:"power2.out"},6.1);tl.fromTo("#s10-l4",{opacity:0,x:-30},{opacity:1,x:0,duration:.5,ease:"power2.out"},7.8);
+tl.fromTo("#s10-ctl",{opacity:0,x:30},{opacity:1,x:0,duration:.7},9.4);
+window.__timelines["s10"]=tl;
+</script>
+</template>

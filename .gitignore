@@ -1,0 +1,17 @@
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+data/
+.env
+__pycache__/
+.pytest_cache/
+.DS_Store
+# private meeting notes
+Meeting*.pdf
+# video caches and renders
+video/.hyperframes/
+video/.thumbnails/
+video/.waveform-cache/
+video/node_modules/
+video/*.mp4

@@ -1,0 +1,37 @@
+<template>
+<style>
+#root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#e6edf3;overflow:hidden}
+.head{position:absolute;left:100px;top:104px;font-size:54px;font-weight:700;letter-spacing:-0.02em;line-height:1.05;white-space:nowrap}
+.sub{position:absolute;left:100px;top:170px;font-size:28px;color:#8b98a8;white-space:nowrap}
+.vp{position:absolute;left:100px;top:232px;width:1720px;height:730px;overflow:hidden;border-radius:16px;border:1px solid #2a3544;background:#070a0e;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(34,211,238,.08)}
+.zoom{position:absolute;left:0;top:0;transform-origin:0 0}
+.zoom img{display:block}
+.ring{position:absolute;border:3px solid #22d3ee;border-radius:8px;box-shadow:0 0 18px rgba(34,211,238,.7);opacity:0}
+.chipw{position:absolute;left:40px;bottom:34px}
+.chip{display:inline-block;max-width:1380px;padding:16px 26px;font-size:32px;font-weight:600;line-height:1.25;background:rgba(7,10,14,.92);border:1px solid #22d3ee66;border-left:6px solid #22d3ee;border-radius:12px;color:#fff;opacity:0}
+.bar{position:absolute;left:100px;top:104px;width:6px;height:50px;background:#22d3ee;border-radius:3px;display:none}
+</style>
+<div id="root" data-composition-id="s4" data-width="1920" data-height="1080">
+<div class="head clip" id="s4-h" data-start="0.1" data-duration="15.70">The agents propose. Nothing runs unseen.</div>
+<div class="sub clip" id="s4-sb" data-start="0.1" data-duration="15.70">Flagship demo: “Acquire the clearest possible image.”</div>
+<div class="vp clip" id="s4-vp" data-start="0" data-duration="16">
+ <div class="zoom" id="s4-z" style="width:1624px;height:730px"><img src="assets/shots/n2.jpg" style="width:1624px;height:730px"><div class="ring" id="s4-r0" style="left:793.4px;top:213.4px;width:51.8px;height:53.9px"></div></div>
+ <div class="chipw clip" id="s4-cw0" data-start="1.6" data-duration="3.20"><div class="chip" id="s4-c0">The Optimizer wants illumination 4% → 90%, citing low SNR in ROI-001</div></div><div class="chipw clip" id="s4-cw1" data-start="4.9" data-duration="2.90"><div class="chip" id="s4-c1">Every proposal shows evidence, a labelled prediction and the risks</div></div><div class="chipw clip" id="s4-cw2" data-start="8.4" data-duration="3.60"><div class="chip" id="s4-c2">The highlighted region is exactly what the evidence refers to</div></div><div class="chipw clip" id="s4-cw3" data-start="12.2" data-duration="3.40"><div class="chip" id="s4-c3">Safety gateway verdict: BLOCKED before execution</div></div>
+</div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#s4-h",{opacity:0,y:18},{opacity:1,y:0,duration:.6,ease:"power3.out"},.1);tl.fromTo("#s4-sb",{opacity:0},{opacity:1,duration:.6},.3);
+tl.set("#s4-z",{x:48.0,y:0,scale:1,transformOrigin:"0 0"},0);
+tl.set("#s4-z",{x:48.0,y:0.0,scale:1.000},0);
+tl.to("#s4-z",{x:-1102.4,y:-302.5,scale:1.738,duration:1.4,ease:"power2.inOut"},1.2);
+tl.to("#s4-z",{x:-172.7,y:-93.2,scale:1.349,duration:1.4,ease:"power2.inOut"},8.0);
+tl.fromTo("#s4-r0",{opacity:0},{opacity:1,duration:.4},8.3);tl.to("#s4-r0",{opacity:0,duration:.4},11.60);
+tl.fromTo("#s4-c0",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},1.6);tl.to("#s4-c0",{opacity:0,duration:.3},4.50);
+tl.fromTo("#s4-c1",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},4.9);tl.to("#s4-c1",{opacity:0,duration:.3},7.50);
+tl.fromTo("#s4-c2",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},8.4);tl.to("#s4-c2",{opacity:0,duration:.3},11.70);
+tl.fromTo("#s4-c3",{opacity:0,y:16},{opacity:1,y:0,duration:.4,ease:"power2.out"},12.2);tl.to("#s4-c3",{opacity:0,duration:.3},15.30);
+
+window.__timelines["s4"]=tl;
+</script>
+</template>
